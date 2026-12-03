@@ -12,3 +12,5 @@ alias cl="clear"
 alias rmf="rm -rf"
 alias cu="cd .."
 alias ex="exec"
+
+alias neofetch="fastfetch -c neofetch"

@@ -1,7 +1,7 @@
 brew "eza"
 brew "gh"
 brew "git"
-brew "neofetch"
+brew "fastfetch"
 brew "starship"
 brew "tree"
 brew "wget"
